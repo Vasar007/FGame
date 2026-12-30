@@ -1,0 +1,32 @@
+name: Build and test
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and test (x64, ${{ matrix.configuration }})
+    runs-on: windows-2025
+    strategy:
+      fail-fast: false
+      matrix:
+        configuration: [Debug, Release]
+    defaults:
+      run:
+        working-directory: FGame
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet restore -p:Platform=x64
+      - run: dotnet build --no-restore -p:Platform=x64 -c ${{ matrix.configuration }}
+      - run: dotnet test --no-build -p:Platform=x64 -c ${{ matrix.configuration }} -- RunConfiguration.TreatNoTestsAsError=true

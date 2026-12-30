@@ -3,8 +3,7 @@
   <PropertyGroup>
     <Platforms>x64</Platforms>
     <OutputType>Exe</OutputType>
-    <TargetFramework>netcoreapp3.1</TargetFramework>
-    <LangVersion>4.7</LangVersion>
+    <TargetFramework>net10.0</TargetFramework>
     <RootNamespace>FGame.ConsoleApp</RootNamespace>
   </PropertyGroup>
 

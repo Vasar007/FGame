@@ -1,13 +1,14 @@
 # FGame
 
 [![License](https://img.shields.io/hexpm/l/plug.svg)](https://github.com/Vasar007/FGame/blob/master/LICENSE)
-[![AppVeyor branch](https://img.shields.io/appveyor/ci/Vasar007/fgame/master.svg)](https://ci.appveyor.com/project/Vasar007/fgame)
+[![Build and test](https://github.com/Vasar007/FGame/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/Vasar007/FGame/actions/workflows/build.yml)
 
 Simple game with some world generation.
 
 ## Dependencies
 
-Target .NET Standard is 2.1 for libraries, .NET Core is 3.1 for console and desktop apps. Version of C# is 8.0, version of F# is 4.7.
+Use the .NET 10 SDK on Windows to build both apps and run the tests.
+The libraries target .NET Standard 2.1.
 
 ## License information
 
@@ -17,6 +18,6 @@ This project is licensed under the terms of the [Apache License 2.0](LICENSE).
 
 #### [Acolyte.NET](https://github.com/Vasar007/Acolyte.NET)
 
-Copyright © 2020 Vasily Vasilyev (vasar007@yandex.ru)
+Copyright © 2020 Vasily Vasilyev (<vasar007@yandex.ru>)
 
 License: [Apache License 2.0](https://github.com/Vasar007/Acolyte.NET/blob/master/LICENSE)
